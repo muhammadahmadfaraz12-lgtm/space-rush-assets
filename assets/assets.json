@@ -1,0 +1,617 @@
+{
+ "player_starter_rocket": {
+  "path": "01_player_spaceships/player_starter_rocket.webp",
+  "w": 640,
+  "h": 391,
+  "kb": 49.7,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "player_viper": {
+  "path": "01_player_spaceships/player_viper.webp",
+  "w": 640,
+  "h": 383,
+  "kb": 44.2,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "player_guardian": {
+  "path": "01_player_spaceships/player_guardian.webp",
+  "w": 640,
+  "h": 362,
+  "kb": 49.2,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "player_phantom": {
+  "path": "01_player_spaceships/player_phantom.webp",
+  "w": 640,
+  "h": 401,
+  "kb": 33.9,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "player_falcon": {
+  "path": "01_player_spaceships/player_falcon.webp",
+  "w": 640,
+  "h": 379,
+  "kb": 47.0,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "player_titan": {
+  "path": "01_player_spaceships/player_titan.webp",
+  "w": 640,
+  "h": 346,
+  "kb": 49.5,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "player_hunter": {
+  "path": "01_player_spaceships/player_hunter.webp",
+  "w": 640,
+  "h": 435,
+  "kb": 57.3,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "player_destroyer": {
+  "path": "01_player_spaceships/player_destroyer.webp",
+  "w": 640,
+  "h": 348,
+  "kb": 48.0,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "player_shadow": {
+  "path": "01_player_spaceships/player_shadow.webp",
+  "w": 640,
+  "h": 427,
+  "kb": 48.3,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "player_galaxy_x_legendary": {
+  "path": "01_player_spaceships/player_galaxy_x_legendary.webp",
+  "w": 640,
+  "h": 394,
+  "kb": 68.2,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "enemy_elite_ufo": {
+  "path": "02_enemy_spaceships/enemy_elite_ufo.webp",
+  "w": 512,
+  "h": 314,
+  "kb": 52.4,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "enemy_heavy_ufo": {
+  "path": "02_enemy_spaceships/enemy_heavy_ufo.webp",
+  "w": 512,
+  "h": 301,
+  "kb": 40.1,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "enemy_kamikaze_drone": {
+  "path": "02_enemy_spaceships/enemy_kamikaze_drone.webp",
+  "w": 512,
+  "h": 314,
+  "kb": 37.6,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "enemy_missile_carrier_ufo": {
+  "path": "02_enemy_spaceships/enemy_missile_carrier_ufo.webp",
+  "w": 512,
+  "h": 279,
+  "kb": 33.3,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "enemy_scout_ufo": {
+  "path": "02_enemy_spaceships/enemy_scout_ufo.webp",
+  "w": 512,
+  "h": 314,
+  "kb": 37.3,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "enemy_fighter_ufo": {
+  "path": "02_enemy_spaceships/enemy_fighter_ufo.webp",
+  "w": 512,
+  "h": 291,
+  "kb": 35.6,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "enemy_sniper_ufo": {
+  "path": "02_enemy_spaceships/enemy_sniper_ufo.webp",
+  "w": 512,
+  "h": 274,
+  "kb": 24.8,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "enemy_alien_boss": {
+  "path": "02_enemy_spaceships/enemy_alien_boss.webp",
+  "w": 768,
+  "h": 376,
+  "kb": 56.0,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "asteroid_small": {
+  "path": "03_meteors_asteroids/asteroid_small.webp",
+  "w": 384,
+  "h": 260,
+  "kb": 22.7,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "asteroid_medium": {
+  "path": "03_meteors_asteroids/asteroid_medium.webp",
+  "w": 512,
+  "h": 406,
+  "kb": 45.2,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "asteroid_giant": {
+  "path": "03_meteors_asteroids/asteroid_giant.webp",
+  "w": 640,
+  "h": 492,
+  "kb": 71.9,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "meteor_burning": {
+  "path": "03_meteors_asteroids/meteor_burning.webp",
+  "w": 512,
+  "h": 323,
+  "kb": 50.1,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "effect_asteroid_explosion": {
+  "path": "03_meteors_asteroids/effect_asteroid_explosion.webp",
+  "w": 512,
+  "h": 354,
+  "kb": 120.7,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "background_deep_space": {
+  "path": "04_space_backgrounds/background_deep_space.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 16.5,
+  "alpha": false
+ },
+ "background_deep_space_lo": {
+  "path": "04_space_backgrounds/background_deep_space_lo.webp",
+  "w": 640,
+  "h": 357,
+  "kb": 3.9,
+  "alpha": false
+ },
+ "background_asteroid_belt": {
+  "path": "04_space_backgrounds/background_asteroid_belt.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 49.9,
+  "alpha": false
+ },
+ "background_asteroid_belt_lo": {
+  "path": "04_space_backgrounds/background_asteroid_belt_lo.webp",
+  "w": 640,
+  "h": 357,
+  "kb": 15.1,
+  "alpha": false
+ },
+ "background_red_nebula": {
+  "path": "04_space_backgrounds/background_red_nebula.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 13.0,
+  "alpha": false
+ },
+ "background_red_nebula_lo": {
+  "path": "04_space_backgrounds/background_red_nebula_lo.webp",
+  "w": 640,
+  "h": 357,
+  "kb": 4.5,
+  "alpha": false
+ },
+ "background_alien_territory": {
+  "path": "04_space_backgrounds/background_alien_territory.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 31.1,
+  "alpha": false
+ },
+ "background_alien_territory_lo": {
+  "path": "04_space_backgrounds/background_alien_territory_lo.webp",
+  "w": 640,
+  "h": 357,
+  "kb": 9.9,
+  "alpha": false
+ },
+ "background_space_station": {
+  "path": "04_space_backgrounds/background_space_station.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 76.7,
+  "alpha": false
+ },
+ "background_space_station_lo": {
+  "path": "04_space_backgrounds/background_space_station_lo.webp",
+  "w": 640,
+  "h": 357,
+  "kb": 21.9,
+  "alpha": false
+ },
+ "background_black_hole_zone": {
+  "path": "04_space_backgrounds/background_black_hole_zone.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 45.9,
+  "alpha": false
+ },
+ "background_black_hole_zone_lo": {
+  "path": "04_space_backgrounds/background_black_hole_zone_lo.webp",
+  "w": 640,
+  "h": 357,
+  "kb": 10.5,
+  "alpha": false
+ },
+ "effect_player_blue_laser_projectile": {
+  "path": "05_weapons_firing_effects/effect_player_blue_laser_projectile.webp",
+  "w": 512,
+  "h": 134,
+  "kb": 26.7,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_enemy_red_laser_projectile": {
+  "path": "05_weapons_firing_effects/effect_enemy_red_laser_projectile.webp",
+  "w": 512,
+  "h": 142,
+  "kb": 23.4,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_double_laser": {
+  "path": "05_weapons_firing_effects/effect_double_laser.webp",
+  "w": 512,
+  "h": 262,
+  "kb": 57.4,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_triple_laser_shot": {
+  "path": "05_weapons_firing_effects/effect_triple_laser_shot.webp",
+  "w": 512,
+  "h": 187,
+  "kb": 25.7,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_missile_exhaust_trail": {
+  "path": "05_weapons_firing_effects/effect_missile_exhaust_trail.webp",
+  "w": 512,
+  "h": 273,
+  "kb": 31.6,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_energy_beam": {
+  "path": "05_weapons_firing_effects/effect_energy_beam.webp",
+  "w": 1024,
+  "h": 221,
+  "kb": 82.4,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_enemy_ship_explosion": {
+  "path": "05_weapons_firing_effects/effect_enemy_ship_explosion.webp",
+  "w": 512,
+  "h": 300,
+  "kb": 53.6,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_player_ship_explosion": {
+  "path": "05_weapons_firing_effects/effect_player_ship_explosion.webp",
+  "w": 512,
+  "h": 317,
+  "kb": 72.5,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "effect_mega_blast_explosion": {
+  "path": "05_weapons_firing_effects/effect_mega_blast_explosion.webp",
+  "w": 768,
+  "h": 586,
+  "kb": 290.9,
+  "alpha": true,
+  "mode": "glow"
+ },
+ "weapon_guided_space_missile": {
+  "path": "05_weapons_firing_effects/weapon_guided_space_missile.webp",
+  "w": 384,
+  "h": 121,
+  "kb": 12.8,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "power_coin_magnet": {
+  "path": "06_special_powers/power_coin_magnet.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 24.1,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "power_double_damage": {
+  "path": "06_special_powers/power_double_damage.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 28.8,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "power_energy_shield": {
+  "path": "06_special_powers/power_energy_shield.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 19.7,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "power_repair_system": {
+  "path": "06_special_powers/power_repair_system.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 25.2,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "power_speed_boost": {
+  "path": "06_special_powers/power_speed_boost.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 22.4,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "power_triple_shot": {
+  "path": "06_special_powers/power_triple_shot.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 20.7,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "collectible_gold_space_coin": {
+  "path": "07_coins_collectibles/collectible_gold_space_coin.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 17.9,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "collectible_blue_energy_crystal": {
+  "path": "07_coins_collectibles/collectible_blue_energy_crystal.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 19.9,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "collectible_legendary_purple_crystal": {
+  "path": "07_coins_collectibles/collectible_legendary_purple_crystal.webp",
+  "w": 256,
+  "h": 256,
+  "kb": 16.4,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "ui_main_menu_background": {
+  "path": "08_ui_game_screens/ui_main_menu_background.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 69.2,
+  "alpha": false
+ },
+ "ui_hangar_background": {
+  "path": "08_ui_game_screens/ui_hangar_background.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 88.7,
+  "alpha": false
+ },
+ "ui_pause_screen_background": {
+  "path": "08_ui_game_screens/ui_pause_screen_background.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 8.3,
+  "alpha": false
+ },
+ "ui_game_over_background": {
+  "path": "08_ui_game_screens/ui_game_over_background.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 21.8,
+  "alpha": false
+ },
+ "ui_victory_background": {
+  "path": "08_ui_game_screens/ui_victory_background.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 56.3,
+  "alpha": false
+ },
+ "ui_panel_frame": {
+  "path": "08_ui_game_screens/ui_panel_frame.webp",
+  "w": 1024,
+  "h": 566,
+  "kb": 34.0,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "ui_hud_frame": {
+  "path": "08_ui_game_screens/ui_hud_frame.webp",
+  "w": 1280,
+  "h": 714,
+  "kb": 58.1,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "ui_button_primary_background": {
+  "path": "08_ui_game_screens/ui_button_primary_background.webp",
+  "w": 512,
+  "h": 269,
+  "kb": 13.4,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "ui_button_secondary_background": {
+  "path": "08_ui_game_screens/ui_button_secondary_background.webp",
+  "w": 512,
+  "h": 294,
+  "kb": 15.3,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "ui_button_danger": {
+  "path": "08_ui_game_screens/ui_button_danger.webp",
+  "w": 512,
+  "h": 237,
+  "kb": 9.6,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "ui_icon_audio": {
+  "path": "09_ui_icons/ui_icon_audio.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 11.0,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_coin": {
+  "path": "09_ui_icons/ui_icon_coin.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 13.9,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_confirm": {
+  "path": "09_ui_icons/ui_icon_confirm.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 8.8,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_health": {
+  "path": "09_ui_icons/ui_icon_health.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 10.5,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_lock": {
+  "path": "09_ui_icons/ui_icon_lock.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 9.4,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_magnet": {
+  "path": "09_ui_icons/ui_icon_magnet.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 10.0,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_missile": {
+  "path": "09_ui_icons/ui_icon_missile.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 8.8,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_pause": {
+  "path": "09_ui_icons/ui_icon_pause.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 11.5,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_shield": {
+  "path": "09_ui_icons/ui_icon_shield.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 12.7,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_spaceship": {
+  "path": "09_ui_icons/ui_icon_spaceship.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 11.1,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_speed_boost": {
+  "path": "09_ui_icons/ui_icon_speed_boost.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 9.1,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_target": {
+  "path": "09_ui_icons/ui_icon_target.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 14.2,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_trophy": {
+  "path": "09_ui_icons/ui_icon_trophy.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 14.1,
+  "alpha": true,
+  "mode": "alpha"
+ },
+ "ui_icon_settings": {
+  "path": "09_ui_icons/ui_icon_settings.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 11.6,
+  "alpha": true,
+  "mode": "flood"
+ },
+ "ui_icon_repair": {
+  "path": "09_ui_icons/ui_icon_repair.webp",
+  "w": 192,
+  "h": 192,
+  "kb": 15.4,
+  "alpha": true,
+  "mode": "flood"
+ }
+}

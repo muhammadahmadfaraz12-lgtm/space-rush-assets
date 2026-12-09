@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>Space Rush asset check</title>
+<style>body{font:14px system-ui;background:#0a0d1a;color:#dfe;padding:16px}.ok{color:#5f5}.bad{color:#f55}img{max-width:60px;max-height:40px;vertical-align:middle;background:#223;margin-right:6px}</style>
+<h2>Space Rush — hosted asset check</h2><p id="s">Loading…</p><div id="l"></div>
+<script>
+fetch('assets/assets.json').then(r=>r.json()).then(async m=>{
+  const keys=Object.keys(m);let ok=0,bad=0,l=document.getElementById('l');
+  await Promise.all(keys.map(k=>new Promise(res=>{const i=new Image();i.crossOrigin='anonymous';
+    i.onload=()=>{ok++;res()};i.onerror=()=>{bad++;l.insertAdjacentHTML('beforeend','<div class=bad>FAILED: '+m[k].path+'</div>');res()};i.src='assets/'+m[k].path;
+    })));
+  document.getElementById('s').innerHTML='<b class='+(bad?'bad':'ok')+'>'+ok+' / '+keys.length+' assets loaded'+(bad?', '+bad+' failed':' — all good')+'</b>';
+});
+</script>
